@@ -56,7 +56,7 @@
         "description": "Montaż rolek (Reels, TikTok, Shorts), grafiki na social media i montaż filmów w Zielonej Górze i online",
         "url": "https://globalcut.pl",
         "telephone": "+48 576 054 446",
-        "email": "mateuszjanczura1999@gmail.com",
+        "email": "contact@globalcut.pl",
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "Zielona Góra",
@@ -2699,7 +2699,7 @@
                     <p>Napisz, czym się zajmujesz. Odezwiemy się w ciągu 24 godzin i powiemy, czy i jak rolki mogą Ci pomóc.</p>
                     <ul>
                         <li><span>Telefon</span><a href="tel:+48576054446">+48 576 054 446</a></li>
-                        <li><span>E-mail</span><a href="mailto:mateuszjanczura1999@gmail.com">mateuszjanczura1999@gmail.com</a></li>
+                        <li><span>E-mail</span><a href="mailto:contact@globalcut.pl">contact@globalcut.pl</a></li>
                         <li><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=100087970451587&amp;locale=pl_PL" target="_blank" rel="noopener">Odwiedź nasz profil</a></li>
                         <li><span>Miejsce</span>Zielona Góra i cała Polska online</li>
                     </ul>
@@ -2753,10 +2753,10 @@
             <h3 class="modal-title" id="fail-title">Wiadomość nie została wysłana</h3>
             <p class="modal-message" id="fail-message">Formularz chwilowo nie działa. Wyślij tę samą wiadomość jednym kliknięciem. Treść jest już wpisana.</p>
             <div class="modal-actions">
-                <a class="submit-btn" id="failMailBtn" href="mailto:mateuszjanczura1999@gmail.com">Wyślij e-mailem</a>
+                <a class="submit-btn" id="failMailBtn" href="mailto:contact@globalcut.pl">Wyślij e-mailem</a>
                 <a class="submit-btn" id="failWaBtn" href="https://wa.me/48576054446" target="_blank" rel="noopener">Wyślij na WhatsApp</a>
             </div>
-            <p class="modal-note"><span id="fail-note-label">albo napisz bezpośrednio:</span> mateuszjanczura1999@gmail.com · +48 576 054 446</p>
+            <p class="modal-note"><span id="fail-note-label">albo napisz bezpośrednio:</span> contact@globalcut.pl · +48 576 054 446</p>
         </div>
     </div>
 
@@ -2884,7 +2884,7 @@
                 const v = id => document.getElementById(id).value.trim();
                 const text = [v('message'), '', 'Potrzeba: ' + document.getElementById('need').selectedOptions[0].text, 'Imię i nazwisko: ' + v('name'), 'Firma: ' + v('company'),
                     'E-mail: ' + v('email')].concat(v('phone') ? ['Telefon: ' + v('phone')] : []).join('\r\n');
-                document.getElementById('failMailBtn').href = 'mailto:mateuszjanczura1999@gmail.com?subject=' +
+                document.getElementById('failMailBtn').href = 'mailto:contact@globalcut.pl?subject=' +
                     encodeURIComponent('Zapytanie od firmy z globalcut.pl') + '&body=' + encodeURIComponent(text);
                 document.getElementById('failWaBtn').href = 'https://wa.me/48576054446?text=' + encodeURIComponent(text);
                 failModal.style.display = 'flex';

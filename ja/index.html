@@ -54,7 +54,7 @@
         "description": "Montaż rolek (Reels, TikTok, Shorts), grafiki na social media i montaż filmów w Zielonej Górze i online",
         "url": "https://globalcut.pl",
         "telephone": "+48 576 054 446",
-        "email": "mateuszjanczura1999@gmail.com",
+        "email": "contact@globalcut.pl",
         "address": {
             "@type": "PostalAddress",
             "addressLocality": "Zielona Góra",
@@ -2697,7 +2697,7 @@
                     <p>事業の内容をお知らせください。24時間以内にご連絡し、ショート動画がお役に立てるかどうか、その方法とあわせてお伝えします。</p>
                     <ul>
                         <li><span>電話</span><a href="tel:+48576054446">+48 576 054 446</a></li>
-                        <li><span>メール</span><a href="mailto:mateuszjanczura1999@gmail.com">mateuszjanczura1999@gmail.com</a></li>
+                        <li><span>メール</span><a href="mailto:contact@globalcut.pl">contact@globalcut.pl</a></li>
                         <li><span>Facebook</span><a href="https://www.facebook.com/profile.php?id=100087970451587&amp;locale=ja_JP" target="_blank" rel="noopener">プロフィールを見る</a></li>
                         <li><span>所在地</span>ポーランド、ジェロナ・グラ（オンラインで世界対応）</li>
                     </ul>
@@ -2751,10 +2751,10 @@
             <h3 class="modal-title" id="fail-title">メッセージを送信できませんでした</h3>
             <p class="modal-message" id="fail-message">フォームが一時的に利用できません。同じ内容をワンクリックで送信できます。本文は入力済みです。</p>
             <div class="modal-actions">
-                <a class="submit-btn" id="failMailBtn" href="mailto:mateuszjanczura1999@gmail.com">メールで送る</a>
+                <a class="submit-btn" id="failMailBtn" href="mailto:contact@globalcut.pl">メールで送る</a>
                 <a class="submit-btn" id="failWaBtn" href="https://wa.me/48576054446" target="_blank" rel="noopener">WhatsAppで送る</a>
             </div>
-            <p class="modal-note"><span id="fail-note-label">または直接ご連絡ください：</span> mateuszjanczura1999@gmail.com · +48 576 054 446</p>
+            <p class="modal-note"><span id="fail-note-label">または直接ご連絡ください：</span> contact@globalcut.pl · +48 576 054 446</p>
         </div>
     </div>
 
@@ -2882,7 +2882,7 @@
                 const v = id => document.getElementById(id).value.trim();
                 const text = [v('message'), '', 'ご希望：' + document.getElementById('need').selectedOptions[0].text, 'お名前：' + v('name'), '会社名：' + v('company'),
                     'メール：' + v('email')].concat(v('phone') ? ['電話番号：' + v('phone')] : []).join('\r\n');
-                document.getElementById('failMailBtn').href = 'mailto:mateuszjanczura1999@gmail.com?subject=' +
+                document.getElementById('failMailBtn').href = 'mailto:contact@globalcut.pl?subject=' +
                     encodeURIComponent('globalcut.plからの法人お問い合わせ') + '&body=' + encodeURIComponent(text);
                 document.getElementById('failWaBtn').href = 'https://wa.me/48576054446?text=' + encodeURIComponent(text);
                 failModal.style.display = 'flex';
